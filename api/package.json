@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@azure/functions": "^4.7.2",
-    "mssql": "^11.0.1"
+    "mssql": "^12.8.9"
   },
   "devDependencies": {
     "@azure/static-web-apps-cli": "2.1.0",
